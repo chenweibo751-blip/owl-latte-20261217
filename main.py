@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the sleepy owl barista picture to /output/entry.png.
+Revision: the lopsided heart is the joke, kept tilted.
 
 The frozen moment: a tiny owl in a cafe apron, one eye half-shut,
 pouring steamed milk with total concentration into a big ceramic
